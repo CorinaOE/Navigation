@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema básico, compatible con MaterialComponents -->
+    <style name="Theme.Navigation" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- personalizaciones opcionales -->
+    </style>
+</resources>
